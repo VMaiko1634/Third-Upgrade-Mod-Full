@@ -3,8 +3,8 @@
 		"resound": {
 			"notification": {
 				"0": {
-				    "name": "{~00AAFF}Third Upgrade Mod Changelog 3.5.0}",
-					"text": "[*] Updated Emerald and New Town plugins: Fixed numerous bugs.\n[*] The mod now includes a readme in Spanish.\n[*] Improved Silos Upgrade feature.\n[*] The wog options to enable {~FFE400}Fourth Upgrades and 8th Dwellings} is working again!\n[*] Creature Overhaul: Countless balances and graphical improvements to the creatures.\n[*] Fixed Lord of Tartarus/Archfiends take overflow damage when they are shot.\n[*] Pandora Boxes feature have been removed.\n\nAnd many more requested fixes and changes have now been implemented! If you'd like another fix, you can find me on the Discord channel by clicking above the title.",
+				    "name": "{~00AAFF}Third Upgrade Mod Changelog 3.5.1}",
+					"text": "[*] Updated mod plugins to the latest version.\n[*] Removed Heropedia.\n[*] Removed -AI boost- from new_town.dat, which caused conflicts with enemy armies, making them disappear.\n[*] Fixed -Insatiable Basilisk-: removed all fire-related elements.\n[*] Fixed an issue where Swordsmen could not be upgraded to Crusaders at the Hill Fort.\n[*] Fixed the name -Upg. Chapel of Stilled Voices- in the Town Hall menu.\n[*] Fixed the names of creatures in the WoG options description.",
 					"url": "https://discord.com/channels/665742159307341827/689568488343208047"
 				},
 				"1": {
