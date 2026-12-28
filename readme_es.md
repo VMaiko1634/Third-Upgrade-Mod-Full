@@ -1,7 +1,7 @@
 ATENCIÓN: El mod Third Upgrades requiere "Visual Studio Redistributable", descárgalo en la página oficial de Microsoft.
 
                 ************** Third Upgrades Mod *****************
-                *************** Version: v3.5.0******************
+                *************** Version: v3.5.1******************
                **************** Amethyst Edition ******************
 Créditos:
 

@@ -12,7 +12,7 @@
                 "name": {
                     "singular": "Darkness Dragon",
                     "plural": "Darkness Dragons",
-                    "description": "Flies. Breath Attack. Immune to all spells. Hates Lord of Thunders. Fear. Fearless. Hides the hero on the map."
+                    "description": "Flies. Breath Attack. Immune to all spells. Hates Master of Thunders. Fear. Fearless. Hides the hero on the map."
                 }
             },
             "194": {
@@ -130,7 +130,7 @@
             "212": {
                 "name": {
                     "singular": "Master of Thunder",
-                    "plural": "Masters of Thunder",
+                    "plural": "Masters of Thunders",
                     "description": "Shoot twice. Fearless. Chain Lightning. Lightning Immunity. No melee nor obstacle penalty. Titan's Lightning Bolt. Mind spell immunity. Hates Chasm Dragon."
                 }
             },
@@ -201,7 +201,7 @@
                 "name": {
                     "singular": "Lich King",
                     "plural": "Lich Kings",
-                    "description": "Undead. Death cloud attack. \nSummon skeletons from a dead ally. \nPrecision. Hates Mage."
+                    "description": "Undead. Death cloud attack. \nSummon skeletons from a dead ally. \nPrecision. Hates Mages."
                 }
             },
             "223": {
@@ -222,7 +222,7 @@
                 "name": {
                     "singular": "Phosphorescent Troglodyte",
                     "plural": "Phosphorescent Troglodytes",
-                    "description": "Immune to Stone Gaze, Blind and Death Stare. \nFearless. Hates Fairy."
+                    "description": "Immune to Stone Gaze, Blind and Death Stare. \nFearless. Hates Fairies."
                 }
             },
             "226": {
@@ -264,7 +264,7 @@
                 "name": {
                     "singular": "Chasm Dragon",
                     "plural": "Chasm Dragons",
-                    "description": "Flies. Breath Attack. Immune to all spells. Hates Guardians of Zeus. Fear. Fearless. No retaliation. Attack and Return."
+                    "description": "Flies. Breath Attack. Immune to all spells. Hates Master of Thunders. Fear. Fearless. No retaliation. Attack and Return."
                 }
             },
             "232": {
